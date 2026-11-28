@@ -1598,3 +1598,12 @@ ai = true
 voice = "ai"
 caption_start = "Five crackers, and just one stays on the"
 ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "#1004"
+name = "Eight nights of lights"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "How many candles shine on the last night"
+ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
