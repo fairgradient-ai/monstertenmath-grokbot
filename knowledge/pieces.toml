@@ -249,44 +249,12 @@ voice = "none"
 caption_start = "Monster Ten's 100 lessons cover every Ki"
 
 [[piece]]
-key = "#405"
-name = "Monster Writes"
-type = "carousel"
-ai = false
-voice = "none"
-caption_start = "Monster Writes: the solo game where your"
-
-[[piece]]
 key = "#406"
 name = "Gentle nights"
 type = "carousel"
 ai = false
 voice = "none"
 caption_start = "Two school years of topics, and the nigh"
-
-[[piece]]
-key = "#407"
-name = "Why a ten-frame?"
-type = "carousel"
-ai = false
-voice = "none"
-caption_start = "Why is there a little grid behind our Mo"
-
-[[piece]]
-key = "#408"
-name = "How it's going"
-type = "carousel"
-ai = false
-voice = "none"
-caption_start = "How do you know how it's going, without "
-
-[[piece]]
-key = "#409"
-name = "Meet the Monster"
-type = "carousel"
-ai = false
-voice = "none"
-caption_start = "Meet the Monster. Teal, two yellow horns"
 
 [[piece]]
 key = "#410"
@@ -490,141 +458,6 @@ caption_start = "How many candles shine on the last night"
 ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
 
 # Week 1 of the weekly Reel cycle (7 to 14 Dec 2026, social PR #62, FAI-1030).
-
-[[piece]]
-key = "#1005"
-name = "Where did they all go?"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Uh-oh: ten crackers went in, and one is"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1006"
-name = "Whisper the answer"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "A whisper game: how many dots? Whisper i"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1007"
-name = "The Monster is back!"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "The Monster is back, with six crackers a"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1008"
-name = "Which bowl has zero?"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Three bowls of cherries. One of them has"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1009"
-name = "Is guessing a bad habit?"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Is guessing in math a bad habit? No: a g"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1010"
-name = "Hands up when you know"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Hands up when you know: how many dots?"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1011"
-name = "Sit still for math?"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Do kids have to sit still to do math? No"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1012"
-name = "What comes after fifteen?"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "What comes after fifteen? Say it with us"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1013"
-name = "Are there more now?"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Five shells close together, then spread"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1014"
-name = "Eight crackers. Five left"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Eight crackers, and the Monster has a pl"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1015"
-name = "Too hard? You decide"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Mom says this one's too hard. Is it? Wat"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1016"
-name = "Just more screen time?"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Is math on a phone just more screen time"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1017"
-name = "Seven left. How many hid?"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Got a cup and nine crackers? That's toni"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1018"
-name = "Which one is third?"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Which kite is third? Count from the left"
-ai_reply = "Good question! The chalk picture is drawn for this Reel, not filmed. The sketched room, the voices and the music are AI-made, which is why it has the AI label."
-
-[[piece]]
-key = "#1019"
-name = "Hide-and-seek dots"
-type = "reel"
-ai = true
-voice = "ai"
-caption_start = "Hide-and-seek dots: they pop up, then hi"
-ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
 
 [[piece]]
 key = "#1020"
