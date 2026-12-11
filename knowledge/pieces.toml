@@ -1607,3 +1607,12 @@ ai = true
 voice = "ai"
 caption_start = "How many candles shine on the last night"
 ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "shake-cloud"
+name = "Shake the Ten Frame (CLOUD)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Ten in the frame, six in sight, and a cl"
+ai_reply = "Good question! The game screens are a real recording of Shake the Ten Frame on our website, the frame and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
