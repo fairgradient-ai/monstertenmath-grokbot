@@ -1616,3 +1616,21 @@ ai = true
 voice = "ai"
 caption_start = "Ten in the frame, six in sight, and a cl"
 ai_reply = "Good question! The game screens are a real recording of Shake the Ten Frame on our website, the frame and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "fingers-eight-two"
+name = "Finger counting (FINGERS)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Eight fingers up, some still folded. Is "
+ai_reply = "Good question! The hands and the Monster are drawn from our own art, the game screens are a real recording of Fuel the Rocket on our website, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "look-stay"
+name = "Quick Look: will the dots stay? (STAY)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "When it flashes too fast, the game waits"
+ai_reply = "Good question! The game screens are a real recording of Quick Look on our website, the frame and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
