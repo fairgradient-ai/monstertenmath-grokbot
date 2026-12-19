@@ -1634,3 +1634,12 @@ ai = true
 voice = "ai"
 caption_start = "When it flashes too fast, the game waits"
 ai_reply = "Good question! The game screens are a real recording of Quick Look on our website, the frame and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "onward-counting-on"
+name = "Counting on: why not start at six? (ONWARD)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "One, two, three, four, five, six... from"
+ai_reply = "Good question! The apples, the hand and the Monster are drawn from our own art, the game screens are a real recording of Fuel the Rocket on our website, and the voices and music are AI-made, which is why it has the AI label."
