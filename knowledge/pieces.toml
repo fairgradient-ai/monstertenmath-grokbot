@@ -1661,3 +1661,12 @@ ai = true
 voice = "ai"
 caption_start = "Your kid counts from one. Every time."
 ai_reply = "Good question! The grapes, the hands and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "four-at-a-glance"
+name = "Four at a glance: seeing how many without counting (GLIMPSE)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Four dots, and your kid touches each one"
+ai_reply = "Good question! The game screens are a real recording of Quick Look on our website, the dots, hands and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
