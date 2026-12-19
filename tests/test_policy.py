@@ -8,8 +8,9 @@ BUILDING = Context("building")
 OPEN = Context("open")
 
 TRIAL_OK = (
-    "The first 30 days are free with just your email, no card. To keep going after that, add a card: nothing is charged "
-    "before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month."
+    "The first 30 days are free with just your email, no card. To keep going after that, add a card: "
+    "nothing is charged before day 31, we remind you 4 days before, and you can cancel in 2 taps. "
+    "Then it's $59.99 a year or $7.99 a month."
 )
 
 
