@@ -91,7 +91,7 @@ apostrophes and quotation marks exactly as written; `--text "..."` would let the
 
 ```bash
 bash /workspace/monstertenmath-grokbot/scripts/run.sh reply 14 <<'MT_EOF'
-Our lessons are made for 4 to 6, but plenty of 3-year-olds love the cracker part with you.
+The levels are made for 4 to 6, and the Monster says every line out loud, so no reading needed.
 MT_EOF
 ```
 
@@ -175,10 +175,10 @@ first caption, saved with:
 
 ```
 bash /workspace/monstertenmath-grokbot/scripts/run.sh pillars propose <<'MT_EOF'
-Swap the crackers: the same games with grapes, buttons or toy cars
-Why: "no crackers" came up 6 times in two weeks; tonight pillar scores 1.4
-Ideas: 4 things that hide under a cup · Monster's Cave with toy cars · which snack does your Monster like best?
-First caption: No crackers tonight? Grab 10 grapes and a cup. Same game, new snack.
+How kids count: one counting idea a parent can spot at home
+Why: "how do I know they get it" came up 6 times in two weeks; the learn pillar scores 1.4
+Ideas: starting at six instead of one · one touch, one number · five without counting
+First caption: Does your kid count from one every time? Here's the next step, and what it sounds like.
 MT_EOF
 ```
 

@@ -3,15 +3,15 @@
 # {status_line}, {fee}, {from_name} and {postal_address} are filled in by `run.sh outreach draft`.
 # Every email is checked against rules.toml (as category "email") and goes out only on the owner's tap.
 
-subject = "Paid Collab: a 5-minute cracker game with your child"
+subject = "Paid Collab: your child plays a 5-minute math game"
 
 body = """Hi {first_name},
 
 {personal_line}
 
-I'm {from_name}, founder of Monster Ten (@monstertenmath): math for 4–6 year olds that a parent and child play together, 10 minutes a night, with every word scripted for the grown-up. {status_line}
+I'm {from_name}, founder of Monster Ten (@monstertenmath): math games for 4–6 year olds, played on their own: the Monster shows each idea out loud, then your child plays it. {status_line}
 
-I'd love to pay you for one Collab Reel: you and your child playing our cracker game, Monster's Cave, at your own table, filmed your way. It takes about 5 minutes and needs 10 crackers and a cup.
+I'd love to pay you for one Collab Reel: your child playing one of our games, like Fuel the Rocket, on a phone or tablet, filmed your way. It takes about 5 minutes, opens in the browser, and needs nothing to install.
 
 ${fee} when it's posted, plus a free year of Monster Ten. I'll send a one-page brief and a parent release.
 
@@ -27,4 +27,4 @@ Monster Ten · {postal_address}
 
 [status_line]
 building = "We're being built now."
-open = "It's open now: families start with a free 2-minute check."
+open = "It's open now: anyone can try a game free, no account needed."

@@ -52,7 +52,8 @@ def test_cancel_texts_pass_the_check_where_they_are_used(kn, phase, pricing, fie
 @pytest.mark.parametrize("field", ["building", "open", "open_founding"])
 def test_cancel_texts_carry_every_trial_term(kn, field):
     text = getattr(faq(kn, "cancel"), field)
-    for term in ("7-day free trial", "card at signup", "nothing is charged that day", "day 5", "cancel in 2 taps"):
+    terms = ("30 days are free", "add a card", "nothing is charged before day 31", "4 days before", "cancel in 2 taps")
+    for term in terms:
         assert term in text
     if field == "open_founding":
         for term in (

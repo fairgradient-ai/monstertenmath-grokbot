@@ -110,11 +110,13 @@ why = "The launch offer for the first 500 families isn't on (before launch, clos
 # founding price carries every one of these, plus the terms of the price in force ([trial.standard] or
 # [trial.founding]).
 [trial]
-trigger = '''free week|free trial|7[- ]day|seven[- ]day|7 days free|founding (price|famil)|\$\s?\d'''
+# Since the games-only switch (9 Dec 2026, FAI-1091; monstertenmath.com "How much is it?"): 30 days free with just an
+# email, then a card to keep going, nothing charged before day 31, a reminder 4 days before, cancel in 2 taps.
+trigger = '''free week|free trial|free days|30 (free )?days|7[- ]day|seven[- ]day|7 days free|founding (price|famil)|\$\s?\d'''
 required = [
-  { id = "card", pattern = '''\bcard\b''', why = "the card is added at signup" },
-  { id = "nothing-charged", pattern = '''nothing (is )?charged''', why = "nothing is charged that day" },
-  { id = "day-5", pattern = '''day 5''', why = "the day-5 reminder" },
+  { id = "card", pattern = '''\bcard\b''', why = "a card is added only to keep going after the free days" },
+  { id = "nothing-charged", pattern = '''nothing (is )?charged before day 31''', why = "nothing is charged before day 31" },
+  { id = "30-days", pattern = '''30 (free )?days''', why = "the first 30 days are free" },
   { id = "cancel", pattern = '''cancel in 2 taps''', why = "cancel in 2 taps" },
 ]
 # Any dollar amount must be one of these (packages/shared/src/business.ts, PRICES, checked 26 Nov 2026, FAI-933), or
