@@ -15,13 +15,13 @@ OPEN = Context("open")
 FOUNDING = Context("open", pricing="founding")
 
 FOUNDING_OK = (
-    "The check is free. Then a 7-day free trial: you add a card at signup and nothing is charged that day. "
-    "We remind you on day 5, and you can cancel in 2 taps. After the 7 days it's $59.99 a year or $7.99 a month. "
+    "The first 30 days are free with just your email, no card. To keep going after that, add a card: nothing is charged "
+    "before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month. "
     "Our first 500 families who sign up pay $29.99 for the first year of a yearly plan, then $59.99 a year."
 )
 STANDARD_OK = (
-    "The check is free. Then a 7-day free trial: you add a card at signup and nothing is charged that day. "
-    "We remind you on day 5, and you can cancel in 2 taps. After the 7 days it's $59.99 a year or $7.99 a month."
+    "The first 30 days are free with just your email, no card. To keep going after that, add a card: nothing is charged "
+    "before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month."
 )
 
 

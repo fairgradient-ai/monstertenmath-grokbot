@@ -81,7 +81,7 @@ id = "when"
 question_only = true
 pattern = '''when (can|will|do|does) (we|i|you|it)|when('s| is) it (out|coming|launching|ready|available)|release date|how long until|coming soon\?|is it out'''
 building = "Very soon. Follow along and you'll see it here first."
-open = "Now! Start with the free 2-minute check at the link in bio. You play it together, and it finds the square your child starts on."
+open = "Now! Tap the link in bio to try a game, no account needed."
 
 # One price for everyone since 26 Nov 2026 (monstertenmath FAI-933): $59.99 a year or $7.99 a month. The founding
 # families (the first 500 who sign up) get the launch offer: $29.99 for the first year of a yearly plan, then $59.99.
@@ -94,12 +94,12 @@ open = "Now! Start with the free 2-minute check at the link in bio. You play it 
 id = "founding"
 question_only = true
 pattern = '''founding|first 500|\b500 families|how many (spots|places|seats|families)\b.*\bleft|(spots|places|seats) (still )?(left|remaining|available)|keep (the|my|this|that) (low |lower |founding )?price|lock(ed)? in (the|my|this|that) price|price (locked|for good|forever)|grandfather\w*'''
-open_founding = "Our first 500 families who sign up pay $29.99 for the first year of a yearly plan, then $59.99 a year. Monthly is $7.99 a month. It starts after the free week: you add a card at signup and nothing is charged that day, we remind you on day 5, and you can cancel in 2 taps. The price on the site's ticket is always the one you'd pay."
+open_founding = "Our first 500 families who sign up pay $29.99 for the first year of a yearly plan, then $59.99 a year. Monthly is $7.99 a month. It starts after the 30 free days, which need just your email. To keep going, add a card: nothing is charged before day 31, and you can cancel in 2 taps. The price on the site's ticket is always the one you'd pay."
 ahead_of_escalation = ["billing"]
 unless = '''refund\w*|charged|charge me|billing|scam\w*|rip ?off|twice|double'''
 
 # How cancelling works (launch pack README section 7: "Can I cancel anytime? Is it easy to cancel?"), with the
-# trial terms whole (section 6). "Can I cancel anytime?" is a question before buying, not a complaint, so this
+# trial terms whole (section 6; since the games-only switch, 30 free days with just an email, card from day 31). "Can I cancel anytime?" is a question before buying, not a complaint, so this
 # answers ahead of the billing escalation. Everything else about cancelling stays with you, through the billing
 # holding line: a charge, a bill, a refund or money back; "my subscription", "our account" and the like; a cancel
 # that already happened ("cancelled", "canceled"); "can't cancel", "won't let me", "please cancel", "I want to
@@ -110,9 +110,9 @@ unless = '''refund\w*|charged|charge me|billing|scam\w*|rip ?off|twice|double'''
 id = "cancel"
 question_only = true
 pattern = '''cancel (at )?any ?time|any ?time cancel|cancel whenever|\b(easy|easily|simple|quick|hard|difficult|tricky|impossible|a pain) (is it )?(to cancel|cancel(l?ing|l?ation))|cancel(l?ing|l?ation) (is |it )?(easy|simple|quick|hard|difficult|tricky|a pain)|\b(way|possible|able) to cancel|\bcan (i|you|we|u|one) (still |always |just |easily |then )?cancel\b|\bif (i|we|you) (\w+ to )?cancel\b|how (does|do|will|would) cancel(l?ing|l?ation) work|how (would|could) (i|we|you|one) cancel|cancell?ation policy'''
-building = "You can cancel in 2 taps. At launch there's a 7-day free trial: you add a card at signup and nothing is charged that day. We remind you on day 5, and after the 7 days it's $59.99 a year or $7.99 a month, unless you cancel."
-open = "You can cancel in 2 taps. First there's a 7-day free trial: you add a card at signup and nothing is charged that day. We remind you on day 5, and after the 7 days it's $59.99 a year or $7.99 a month, unless you cancel."
-open_founding = "You can cancel in 2 taps. First there's a 7-day free trial: you add a card at signup and nothing is charged that day. We remind you on day 5, and after the 7 days it's $59.99 a year or $7.99 a month, unless you cancel. Our first 500 families who sign up pay $29.99 for the first year of a yearly plan, then $59.99 a year."
+building = "You can cancel in 2 taps. The first 30 days are free with just your email, no card. To keep going after that, add a card: nothing is charged before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month."
+open = "You can cancel in 2 taps. The first 30 days are free with just your email, no card. To keep going after that, add a card: nothing is charged before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month."
+open_founding = "You can cancel in 2 taps. The first 30 days are free with just your email, no card. To keep going after that, add a card: nothing is charged before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month. Our first 500 families who sign up pay $29.99 for the first year of a yearly plan, then $59.99 a year."
 ahead_of_escalation = ["billing"]
 unless = '''charg\w*|\bbill(s|ed|ing)?\b|refund\w*|money back|\bpaid\b|payment|scam\w*|rip ?off|fraud\w*|twice|double|\b(my|our) (subscription|account|membership|plan|order|(free )?(trial|week))\b|cancel (it|this|that) for (me|us)|cancel (me|us)\b|can you (please |pls )?cancel (it|this|that|mine|ours)\b|cancell?ed\b|already cancel|(can'?t|cannot|couldn'?t|unable to|tried to|trying to) cancel|why can'?t (i|we|you)|(won'?t|doesn'?t|didn'?t|wouldn'?t) let (me|us)|(please|pls|plz) cancel|(?<!if )\b(i|we) (really )?(want|need|wanna|would like|'d like) to cancel'''
 
@@ -120,42 +120,42 @@ unless = '''charg\w*|\bbill(s|ed|ing)?\b|refund\w*|money back|\bpaid\b|payment|s
 id = "price"
 question_only = true
 pattern = '''how much|\bprice\b|\bpricing\b|\bcost\b|\bcosts\b|is it free|is this free|subscription\b|monthly fee|one[- ]time'''
-building = "At launch: a 7-day free trial. You add a card at signup and nothing is charged that day. We remind you on day 5, and you can cancel in 2 taps. After the 7 days it's $59.99 a year or $7.99 a month."
-open = "The check is free. Then a 7-day free trial: you add a card at signup and nothing is charged that day. We remind you on day 5, and you can cancel in 2 taps. After the 7 days it's $59.99 a year or $7.99 a month."
-open_founding = "The check is free. Then a 7-day free trial: you add a card at signup and nothing is charged that day. We remind you on day 5, and you can cancel in 2 taps. After the 7 days it's $59.99 a year or $7.99 a month. Our first 500 families who sign up pay $29.99 for the first year of a yearly plan, then $59.99 a year."
+building = "Free to start. The first 30 days are free with just your email, no card. To keep going after that, add a card: nothing is charged before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month."
+open = "Free to start. The first 30 days are free with just your email, no card. To keep going after that, add a card: nothing is charged before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month."
+open_founding = "Free to start. The first 30 days are free with just your email, no card. To keep going after that, add a card: nothing is charged before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month. Our first 500 families who sign up pay $29.99 for the first year of a yearly plan, then $59.99 a year."
 
 [[faq]]
 id = "card-for-check"
 question_only = true
 pattern = '''(need|ask|asks|require|requires|want|wants|take|takes) (for )?(a |my )?(credit |debit )?card'''
-open = "No. The check is free and asks for no card. If you then start the free week, you add a card at signup and nothing is charged that day. We remind you on day 5, you can cancel in 2 taps, and after the 7 days it's $59.99 a year or $7.99 a month."
-open_founding = "No. The check is free and asks for no card. If you then start the free week, you add a card at signup and nothing is charged that day. We remind you on day 5, you can cancel in 2 taps, and after the 7 days it's $59.99 a year or $7.99 a month. Our first 500 families who sign up pay $29.99 for the first year of a yearly plan, then $59.99 a year."
+open = "No. Trying a game needs no account, and starting free needs just your email. To keep going after the 30 free days, add a card: nothing is charged before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month."
+open_founding = "No. Trying a game needs no account, and starting free needs just your email. To keep going after the 30 free days, add a card: nothing is charged before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month. Our first 500 families who sign up pay $29.99 for the first year of a yearly plan, then $59.99 a year."
 
 [[faq]]
 id = "link"
 question_only = true
 pattern = '''where('s| is) (the |your )?(link|website|site|app)|what('s| is) the (link|website|site)|link\?|website\?|no link|can'?t find (the |your )?link'''
 building = "There isn't one yet. Follow along and you'll see it here first."
-open = "Tap the link in our bio, monstertenmath.com/insta. It opens the free 2-minute check."
+open = "Tap the link in our bio, monstertenmath.com/insta. You can try a game right away, no account needed."
 
 [[faq]]
 id = "ages"
 question_only = true
 pattern = '''what ages?\b|which ages?\b|age range|ages\?|how old (does|should|do)|what age (is|does)'''
-building = "4 to 6. The lessons start at counting and go up to adding and subtracting within 20."
-open = "4 to 6. The lessons start at counting and go up to adding and subtracting within 20."
+building = "4 to 6. The 100 levels run from counting to sums like 8 + 5."
+open = "4 to 6. The 100 levels run from counting to sums like 8 + 5."
 
 [[faq]]
 id = "bad-at-math"
 pattern = '''(i'?m|i am) (so |really )?(bad|terrible|awful|hopeless|not good|no good) (at|with) math|not a math person|i hate math|math (scares|terrifies) me'''
-building = "That's who the scripts are for. Every word is written out. You read, your child plays."
-open = "That's who the scripts are for. Every word is written out. You read, your child plays."
+building = "No math needed from you. The Monster shows each idea out loud, your child plays it, and your grown-up corner shows what sticks."
+open = "No math needed from you. The Monster shows each idea out loud, your child plays it, and your grown-up corner shows what sticks."
 
 [[faq]]
 id = "platform"
 question_only = true
 pattern = '''iphone|android|\bios\b|app store|google play|play store'''
-# Launch (Tue 24 Nov 2026) is web only: lessons play in the browser. The iPhone and Android apps come later, with no
+# Launch (Tue 24 Nov 2026) is web only: levels play in the browser. The iPhone and Android apps come later, with no
 # date given (the owner, 20 Nov 2026). When a store listing is live, bring back open_by_stores (git history).
 building = "It will play in your browser, on a phone, tablet or computer. Apps for iPhone and Android come later."
 open = "It plays in your browser, on a phone, tablet or computer. Apps for iPhone and Android come later."
@@ -164,20 +164,20 @@ open = "It plays in your browser, on a phone, tablet or computer. Apps for iPhon
 id = "check-a-test"
 question_only = true
 pattern = '''is (it|the check|this|that) a (test|quiz|screening|assessment|exam)'''
-building = "It's a 2-minute check you play together. It finds the square your child starts on. There are no wrong answers."
-open = "It's a 2-minute check you play together. It finds the square your child starts on. There are no wrong answers. It's free, at the link in bio."
+building = "No. A short game in the app finds the square your child starts on, and it can move back if a level is too hard."
+open = "No. A short game in the app finds the square your child starts on, and it can move back if a level is too hard. Start free at the link in bio."
 
 [[faq]]
 id = "screen-time"
 pattern = '''screen ?time|more screens?|screens? for (4|four|little|young)|another app for kids'''
-building = "Half the night is 5 minutes with real crackers at the table, with you. Your child's time alone on the phone is a 3-minute game, then a sticker, and the night's done."
-open = "Half the night is 5 minutes with real crackers at the table, with you. Your child's time alone on the phone is a 3-minute game, then a sticker, and the night's done."
+building = "One new level a day, a few minutes, then a sticker and it's done. No ads, no prices and nothing to keep up with on your child's screens."
+open = "One new level a day, a few minutes, then a sticker and it's done. No ads, no prices and nothing to keep up with on your child's screens."
 
 [[faq]]
 id = "free-apps"
 pattern = '''free apps?|why (would i |should i )?pay|why pay'''
-building = "Apps your child plays alone are great practice. This is 10 minutes you play together, with every word scripted for you."
-open = "Apps your child plays alone are great practice. This is 10 minutes you play together, with every word scripted for you."
+building = "Fair question. The Monster shows each idea out loud before your child plays it, and answers are built or dragged, so a lucky tap doesn't count."
+open = "Fair question. The Monster shows each idea out loud before your child plays it, and answers are built or dragged, so a lucky tap doesn't count. Try a game free at the link in bio."
 
 [[faq]]
 id = "robotic-voice"
@@ -187,15 +187,15 @@ open = "Fair! It's an AI voice, which is why it has the AI label. Thanks for tel
 # Also tell the owner: growth plan section 8 has the re-cut for comments like this.
 notify = "A voice complaint: the growth plan's section 8 has the re-cut for this."
 
-# Standards. Launch is Tue 24 Nov 2026 with the restructured lessons (v2): every Kindergarten and Grade 1 standard
-# has at least one lesson (social repo instagram/new-lessons-campaign.md). Never "ahead", "surpasses" or a school's name.
+# Standards. Since the games-only switch (9 Dec 2026, FAI-1091) each level is matched to a Common Core standard, and
+# every Kindergarten and Grade 1 standard has a level (monstertenmath.com, "Does it follow what school teaches?"). Never "ahead", "surpasses" or a school's name.
 [[faq]]
 id = "standards"
 source = "bot"
 question_only = true
 pattern = '''common core|\bstandards?\b|curriculum|grade[- ]level|aligned|\balign\w*|what (do|does) (it|they|the lessons) (teach|cover)|(kindergarten|first grade|1st grade|grade 1) (math|topics)'''
-building = "Yes. Every Kindergarten and Grade 1 math standard (the Common Core, which California uses) has at least one lesson, and a few lessons go on to Grade 2 topics. We'll publish the map, standard by standard, when we open."
-open = "Yes. Every Kindergarten and Grade 1 math standard (the Common Core, which California uses) has at least one lesson, and a few lessons go on to Grade 2 topics. The map, standard by standard, is on our website, and the free 2-minute check is at the link in bio."
+building = "Yes. Each level is matched to a Common Core math standard, and every Kindergarten and Grade 1 standard has a level."
+open = "Yes. Each level is matched to a Common Core math standard, and every Kindergarten and Grade 1 standard has a level. Try a game free at the link in bio."
 
 # ---------------------------------------------------------------------------------------------------
 # Short praise with no question: a thank-you, never the same line twice in a row on one post.

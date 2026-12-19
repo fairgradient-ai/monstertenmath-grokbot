@@ -223,7 +223,7 @@ def test_open_phase_changes_the_answers(make_engine):
     engine.sweep()
     texts = {p["parent"]: p["text"] for p in fake.posted}
     assert texts["d1"].startswith("Tap the link in our bio")
-    assert texts["d2"].startswith("Now! Start with the free 2-minute check")
+    assert texts["d2"].startswith("Now! Tap the link in bio to try a game")
 
 
 def test_wrong_account_is_refused(make_engine):

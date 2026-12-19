@@ -8,8 +8,8 @@ BUILDING = Context("building")
 OPEN = Context("open")
 
 TRIAL_OK = (
-    "The check is free. Then a 7-day free trial: you add a card at signup and nothing is charged that day. "
-    "We remind you on day 5, and you can cancel in 2 taps. After the 7 days it's $59.99 a year or $7.99 a month."
+    "The first 30 days are free with just your email, no card. To keep going after that, add a card: nothing is charged "
+    "before day 31, we remind you 4 days before, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month."
 )
 
 
@@ -61,8 +61,8 @@ def test_building_phase_points_nowhere(kn, text):
 
 def test_signup_as_a_noun_is_fine_before_launch(kn):
     building_price = (
-        "At launch: a 7-day free trial. You add a card at signup and nothing is charged that day. We remind you "
-        "on day 5, and you can cancel in 2 taps. After the 7 days it's $59.99 a year or $7.99 a month."
+        "Free to start: the first 30 days are free with just your email. To keep going, add a card: nothing is charged "
+        "before day 31, and you can cancel in 2 taps. Then it's $59.99 a year or $7.99 a month."
     )
     assert check(building_price, BUILDING, kn.rules) == []
 
@@ -110,7 +110,7 @@ def test_mentioning_the_person_we_answer_is_fine(kn):
 def test_never_open_a_guess_reply_with_no(kn):
     assert "never-no" in ids("No, it was 3.", Context("building", "guess"), kn)
     # ...but a plain question can be answered "No." (the pack's card-for-check reply does)
-    assert "never-no" not in ids("No. The check is free and asks for no card.", Context("open", "faq"), kn)
+    assert "never-no" not in ids("No. Trying a game asks for no card.", Context("open", "faq"), kn)
 
 
 def test_empty_and_long(kn):

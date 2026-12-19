@@ -97,7 +97,7 @@ def test_ai_question_uses_the_piece_line(kn):
 def test_faq_by_phase(kn):
     assert sort(kn, "Where's the link?").reply.startswith("There isn't one yet")
     assert sort(kn, "Where's the link?", phase="open").reply.startswith("Tap the link in our bio")
-    assert sort(kn, "How much will it cost?", phase="open").reply.startswith("The check is free.")
+    assert sort(kn, "How much will it cost?", phase="open").reply.startswith("Free to start.")
 
 
 def test_faq_needs_a_question(kn):
@@ -115,7 +115,7 @@ def test_platform_reply_is_the_browser(kn):
 
 def test_card_question_has_no_building_reply(kn):
     assert sort(kn, "Do I need a card?", phase="building").tier == "draft"
-    assert sort(kn, "Do I need a card?", phase="open").reply.startswith("No. The check is free")
+    assert sort(kn, "Do I need a card?", phase="open").reply.startswith("No. Trying a game needs no account")
 
 
 def test_piece_limited_and_voice_limited_faqs(kn):

@@ -47,8 +47,8 @@ def test_draft_from_heredoc_keeps_dollar_signs_and_quotes(run):
     _, out = run("sweep")
     n = item_number(out, "mo_asks")
     text = (
-        "Our lessons are made for 4 to 6. If you start the free week later, you add a card at signup and "
-        "nothing is charged that day. We remind you on day 5, you can cancel in 2 taps, and after the 7 days "
+        "Our levels are made for 4 to 6. The first 30 days are free with just your email. To keep going, add a card: "
+        "nothing is charged before day 31, you can cancel in 2 taps, and after the 30 days "
         "it's $59.99 a year or $7.99 a month.\n"
     )
     code, out = run("draft", n, stdin=text)

@@ -70,7 +70,7 @@ def test_dms(make_engine):
     res = engine.sweep()
     assert res.threads == 5
     dms = {p["to"]: p["text"] for p in fake.posted if p["kind"] == "dm"}
-    assert dms["u100"].startswith("At launch: a 7-day free trial")  # canned price answer
+    assert dms["u100"].startswith("Free to start.")  # canned price answer
     assert dms["u200"].startswith("We'd love to hear more!")  # business: holding line
     assert "u300" not in dms and "u400" not in dms and "u500" not in dms
     assert dm_item(engine, "dm3").status == "queued"  # a question: written by the Grok Bot
