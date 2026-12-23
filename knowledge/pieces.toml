@@ -1688,3 +1688,39 @@ ai = true
 voice = "ai"
 caption_start = "\"Four cups.\" Saying how many out loud is"
 ai_reply = "Good question! The game screens are a real recording of Shake the Ten Frame on our website, the cups, grapes, hand and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "say-then-count"
+name = "Say six, then count: how many first, then count (CRAYONS)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Six crayons. Your kid counts them all,"
+ai_reply = "Good question! The game screens are a real recording of Quick Look on our website, the crayons, the hand and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "seven-and-three"
+name = "Seven blocks, make ten (TOWER)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "A tower of seven. It wants to be ten."
+ai_reply = "Good question! The game screens are a real recording of Fuel the Rocket on our website, the blocks and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "cars-in-the-box"
+name = "How many cars went in? (TAKEAWAY)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Eight cars on the rug. Then some drive"
+ai_reply = "Good question! The game screens are a real recording of Shake the Ten Frame on our website, the toy cars, the box and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "just-name-it"
+name = "Don't ask how they know: see it and name it (DICE)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "They say \"three!\" and you say \"how do"
+ai_reply = "Good question! The game screens are a real recording of Quick Look on our website, the die and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
