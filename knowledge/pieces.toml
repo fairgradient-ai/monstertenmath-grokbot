@@ -1688,3 +1688,12 @@ ai = true
 voice = "ai"
 caption_start = "\"Four cups.\" Saying how many out loud is"
 ai_reply = "Good question! The game screens are a real recording of Shake the Ten Frame on our website, the cups, grapes, hand and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "say-each-square"
+name = "Say each square: a number board on paper and a bottle cap (BOARD)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Same board game, one small change: what's on"
+ai_reply = "Good question! The game screens are a real recording of Fuel the Rocket on our website, the number strip, the bottle cap and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
