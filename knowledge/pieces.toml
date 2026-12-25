@@ -1733,3 +1733,21 @@ ai = true
 voice = "ai"
 caption_start = "Same board game, one small change: what's on"
 ai_reply = "Good question! The game screens are a real recording of Fuel the Rocket on our website, the number strip, the bottle cap and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "tidy-rows"
+name = "Tidy the heap: six blocks in a heap, then in two rows (TIDY)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Six blocks in a messy heap. The"
+ai_reply = "Good question! The game screens are a real recording of Quick Look on our website, the blocks and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
+key = "guess-then-count"
+name = "Guess, then count: three grapes in a cup and two more (GUESS)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Three grapes in a cup. Two more"
+ai_reply = "Good question! The game screens are a real recording of Shake the Ten Frame on our website, the cup, the grapes and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
