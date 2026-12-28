@@ -1663,6 +1663,15 @@ caption_start = "Five grapes for you, five for me."
 ai_reply = "Good question! The game screens are a real recording of Shake the Ten Frame on our website, the grapes, hands and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
 
 [[piece]]
+key = "show-me-on-your-fingers"
+name = "Show me on your fingers: says four, shows three (SHOWME)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "You hear \"four\". You see three little finge"
+ai_reply = "Good question! The game screens are a real recording of Quick Look on our website, the hand, the apples and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
 key = "start-at-six"
 name = "Start at six: counting on with a plate of grapes (SIX)"
 type = "reel"
