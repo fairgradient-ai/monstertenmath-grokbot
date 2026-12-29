@@ -1627,6 +1627,15 @@ caption_start = "Eight fingers up, some still folded. Is "
 ai_reply = "Good question! The hands and the Monster are drawn from our own art, the game screens are a real recording of Fuel the Rocket on our website, and the voices and music are AI-made, which is why it has the AI label."
 
 [[piece]]
+key = "four-chairs-one-plate"
+name = "Four chairs, one plate: how many more (PLATES)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "The food is hot, the table is bare,"
+ai_reply = "Good question! The game screens are a real recording of Fuel the Rocket on our website, the table, plates, toy cars and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
 key = "look-stay"
 name = "Quick Look: will the dots stay? (STAY)"
 type = "reel"
