@@ -1636,6 +1636,15 @@ caption_start = "When it flashes too fast, the game waits"
 ai_reply = "Good question! The game screens are a real recording of Quick Look on our website, the frame and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
 
 [[piece]]
+key = "four-blocks-again"
+name = "One wrong answer, one more try: a tower of four blocks (RETRY)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "When \"I can't do it\" shows up right after"
+ai_reply = "Good question! The blocks, the hand and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
 key = "rocket-wobble"
 name = "One can too many: the spare can wobbles (WOBBLE)"
 type = "reel"
