@@ -1717,6 +1717,15 @@ caption_start = "Eight cars on the rug. Then some drive"
 ai_reply = "Good question! The game screens are a real recording of Shake the Ten Frame on our website, the toy cars, the box and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
 
 [[piece]]
+key = "own-marks"
+name = "Now nobody knows who won: the score in the lines (MARKS)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "A score sheet with no numbers on it"
+ai_reply = "Good question! The score sheet, the crayon lines, the dice, the hands and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
 key = "just-name-it"
 name = "Don't ask how they know: see it and name it (DICE)"
 type = "reel"
