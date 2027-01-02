@@ -864,6 +864,15 @@ caption_start = "Try it tonight: the snack pattern. Lay o"
 ai_reply = "Good question! The pictures are drawn from our own game art, and the voice and music are AI-made, which is why it has the AI label. Every activity comes from the lesson scripts in Monster Ten."
 
 [[piece]]
+key = "seven-ducks"
+name = "Seven ducks, a hundred numbers: a count that won't stop (SLIDE)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Seven rubber ducks can be counted all"
+ai_reply = "Good question! The ducks, the bath, the numbers and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
 key = "#561"
 name = "Doubles plate"
 type = "reel"
