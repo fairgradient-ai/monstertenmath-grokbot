@@ -1578,6 +1578,15 @@ voice = "ai"
 caption_start = "Is this pizza cut in half? Count the top"
 ai_reply = "Good question! The chalk picture is drawn for this Reel, not filmed. The sketched room, the voices and the music are AI-made, which is why it has the AI label."
 
+[[piece]]
+key = "hundred-taps"
+name = "A hundred taps, one quiet moment: active means thinking (THINKING)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Watch for the moment your kid's finger s"
+ai_reply = "Good question! The rocket, the fingerprints and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
 # The growth team's Reels, #1001 on (social repo, instagram/growth-team/RUNBOOK.md): new numbers or a new myth inside the evening
 # series' templates, each scheduled through a lineup review the owner approved.
 
