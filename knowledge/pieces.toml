@@ -1798,6 +1798,15 @@ caption_start = "A score sheet with no numbers on it"
 ai_reply = "Good question! The score sheet, the crayon lines, the dice, the hands and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
 
 [[piece]]
+key = "four-doors"
+name = "Why only that one door? Four doors and ten frogs (FROGS)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Four little doors, and your kid only"
+ai_reply = "Good question! The frogs, the doors, the toy, the hands and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
 key = "just-name-it"
 name = "Don't ask how they know: see it and name it (DICE)"
 type = "reel"
