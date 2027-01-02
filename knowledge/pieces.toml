@@ -1672,6 +1672,15 @@ caption_start = "When \"I can't do it\" shows up right after"
 ai_reply = "Good question! The blocks, the hand and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
 
 [[piece]]
+key = "four-mornings"
+name = "Four mornings of grapes: knew it yesterday, gone today (OVERNIGHT)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Yesterday's plate got a"
+ai_reply = "Good question! The grapes, the hand and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
 key = "rocket-wobble"
 name = "One can too many: the spare can wobbles (WOBBLE)"
 type = "reel"
