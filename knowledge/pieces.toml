@@ -1717,6 +1717,15 @@ caption_start = "Eight cars on the rug. Then some drive"
 ai_reply = "Good question! The game screens are a real recording of Shake the Ten Frame on our website, the toy cars, the box and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
 
 [[piece]]
+key = "spin-the-tray"
+name = "Spin the tray: four red blocks and two blue, turned half way (SPIN)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Four red blocks and two blue ones, all in"
+ai_reply = "Good question! The game screens are a real recording of Shake the Ten Frame on our website, the tray, the blocks and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
 key = "just-name-it"
 name = "Don't ask how they know: see it and name it (DICE)"
 type = "reel"
