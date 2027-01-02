@@ -1726,6 +1726,15 @@ caption_start = "They say \"three!\" and you say \"how do"
 ai_reply = "Good question! The game screens are a real recording of Quick Look on our website, the die and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
 
 [[piece]]
+key = "cup-countdown"
+name = "Count back to blast off: a stack of five cups, one off at a time (LIFTOFF)"
+type = "reel"
+ai = true
+voice = "ai"
+caption_start = "Tonight's big countdown is counting practice in"
+ai_reply = "Good question! The game screens are a real recording of Fuel the Rocket on our website, the cups, the steps and the Monster are drawn from our own art, and the voices and music are AI-made, which is why it has the AI label."
+
+[[piece]]
 key = "say-each-square"
 name = "Say each square: a number board on paper and a bottle cap (BOARD)"
 type = "reel"
